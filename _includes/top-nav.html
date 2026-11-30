@@ -1,39 +1,37 @@
-<nav class="navbar navbar-dark theme-colors navbar-expand-lg no-select">
-  <div class="container">
-    <a class="navbar-brand" href="/"><img src="/assets/img/primary/logo.webp" alt="bookenjenn logo" draggable="false"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
-      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse noselect" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a {% if page.name=="index.md" %}class='nav-link active' {% else %}class='nav-link' {% endif %} href="/"
-            draggable="false">HOME</a>
-        </li>
-        <li class="nav-item">
-          <a {% if page.name=="blog.md" %}class='nav-link active' {% else %}class='nav-link' {% endif %} href="/blog"
-            draggable="false">BLOG</a>
-        </li>
-        <li class="nav-item">
-          <a {% if page.name=="portfolio.html" %}class='nav-link active' {% else %}class='nav-link' {% endif %}
+<nav class="navbar no-select">
+  <div class="nav-container">
+    <a class="navbar-brand" href="/"><img src="/assets/img/primary/logo.webp" alt="bookenjenn logo"
+        draggable="false"></a>
+    <ul id="nav-items" class="navbar-nav is-hidden">
+      <li class="nav-item">
+        <a {% if page.name=="index.md" %}class='nav-link active' {% else %}class='nav-link' {% endif %} href="/"
+          draggable="false">HOME</a>
+      </li>
+      <li class="nav-item">
+        <a {% if page.name=="blog.md" %}class='nav-link active' {% else %}class='nav-link' {% endif %} href="/blog"
+          draggable="false">BLOG</a>
+      </li>
+      <li class="nav-item">
+        <a {% if page.name=="portfolio.html" %}class='nav-link active' {% else %}class='nav-link' {% endif %}
           href="/portfolio">PORTFOLIO</a>
-        </li>
-        <li class="nav-item">
-          <a {% if page.name=="contact.md" %}class='nav-link active' {% else %}class='nav-link' {% endif %}
-            href="/contact">ABOUT</a>
-        </li>
-        <li class="nav-item">
-          <a {% if page.name=="search.html" %}class='nav-link active' {% else %}class='nav-link' {% endif %}
-            href="/search">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="20" fill="#B0A3D4" aria-label="Search">
-              <path
-                d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z" />
-            </svg>
-          </a>
-        </li>
-      </ul>
-    </div>
+      </li>
+      <li class="nav-item">
+        <a {% if page.name=="contact.md" %}class='nav-link active' {% else %}class='nav-link' {% endif %}
+          href="/contact">ABOUT</a>
+      </li>
+      <li class="nav-item">
+        <a {% if page.name=="search.html" %}class='nav-link active' {% else %}class='nav-link' {% endif %}
+          href="/search">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="20" fill="#B0A3D4"
+            aria-label="Search">
+            <path
+              d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z" />
+          </svg>
+        </a>
+      </li>
+    </ul>
   </div>
+  <button id="nav-items-toggle" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <i class="fas fa-bars" aria-hidden="true"></i>  </button>
 </nav>
