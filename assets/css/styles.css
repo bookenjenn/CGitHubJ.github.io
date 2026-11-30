@@ -179,6 +179,14 @@ a:hover,
   padding-top: var(--top-nav-height);
 }
 
+.post-switcher-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-align: center;
+  margin: auto;
+  max-width: var(--max-width);
+}
+
 .navbar-toggler {
   display: none;
 }

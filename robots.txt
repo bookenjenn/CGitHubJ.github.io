@@ -2,7 +2,7 @@
 ---
 
 # Robots.txt for bookenjenn.com
-# search engines
+# GOOGLE
 User-agent: Googlebot
 User-agent: Googlebot-Image
 User-agent: Googlebot-News
@@ -10,16 +10,17 @@ User-agent: Storebot-Google
 User-agent: Google-InspectionTool
 User-agent: Google-Read-Aloud
 User-agent: FeedFetcher-Google
+
+# OTHER MAJOR ENGINES
 User-agent: Applebot
 User-agent: Bingbot
 User-agent: DuckDuckBot
 User-agent: Slurp
-User-agent: YandexBot
 User-agent: Baiduspider
 User-agent: SeznamBot
 User-agent: PetalBot
 
-# social
+# SOCIAL MEDIA
 User-agent: FacebookBot
 User-agent: facebookexternalhit
 User-agent: Meta-ExternalFetcher
@@ -32,72 +33,52 @@ User-agent: Discordbot
 User-agent: Pinterestbot
 User-agent: TelegramBot
 
-# assist
+# AI SEARCH AND ASSISTANT FETCHERS
 User-agent: Claude-SearchBot
 User-agent: Gemini-Deep-Research
 User-agent: OAI-SearchBot
 User-agent: DuckAssistBot
 User-agent: PerplexityBot
 User-agent: ChatGPT-User
+User-agent: Claude-User
 User-agent: Perplexity-User
 User-agent: xAI-Bot
 User-agent: Amzn-SearchBot
 User-agent: Kimi-SearchBot
 
-# archive
-User-agent: archive.org_bot
+# ARCHIVE AND SEO TOOLS
 User-agent: AhrefsBot
 
-# other
+# DIRECTIVES
 Allow: /
 Disallow: /data
 Disallow: /data/
 Disallow: /404
 Disallow: /404/
-Disallow: /privacy
-Disallow: /privacy/
+Disallow: /video
+Disallow: /video/
 Disallow: /search
 Disallow: /search/
-Disallow: /social
-Disallow: /social/
 Disallow: /?s=
-Disallow: /reports
-Disallow: /reports/
-Disallow: /wp-admin
-Disallow: /wp-admin/
-Disallow: /checkout
-Disallow: /checkout/
-Disallow: /cart
-Disallow: /cart/
-Disallow: /account
-Disallow: /account/
-Disallow: /.env
-Disallow: /.env/
-Disallow: /404
-Disallow: /legal/terms-and-conditions
-Disallow: /legal/privacy-policy
-Disallow: /contact
-Disallow: /mediaposts
-Disallow: /articles
-Disallow: /bookreviews
-Disallow: /blogposts
-Disallow: /assets/files/
+Disallow: /?q=
+Disallow: /*?q=
 
-# explicit disallow
+# ADDITIONAL EXPLICIT DISALLOW REQUESTS
 User-agent: Applebot-Extended
 User-agent: Amazonbot
 User-agent: ClaudeBot
-User-agent: Claude-User
 User-agent: Google-Extended
+User-agent: Google-CloudVertexBot
 User-agent: Bytespider
 User-agent: GPTBot
 User-agent: CCBot
 User-agent: GrokBot
 User-agent: omgili
 User-agent: Meta-ExternalAgent
+User-agent: KimiBot
 Disallow: /
 
-# everything else
+# DISALLOW EVERYTHING ELSE
 User-agent: *
 Disallow: /
 
